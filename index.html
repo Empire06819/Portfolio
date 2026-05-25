@@ -1,0 +1,103 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+  <title> Personal Site — Senuga</title>
+<body>
+  <div class="container" id="site">
+    <header>
+      <a class="brand" href="#">
+          <div class="name" style="font-weight:700">
+          Senuga</div>
+          <div class="muted" style="font-size:12px">Frontend Developer • Photographer</div>
+        </div>
+      </a><div style="display:flex;align-items:center;gap:12px">
+    <nav aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="card hero">
+      <div style="flex:1">
+        <h1>Hello — I'm Senuga Oluwakayayode Samuel</h1>
+        <p>Building delightful front-end experiences. I also shoot photos and tinker with small web projects.</p>
+        <p style="margin-top:12px"><a class="btn" href="#projects">See my work</a></p>
+      </div>
+      <div style="width:120px;text-align:center">
+        <img src="1000195889.jpg" alt="Your avatar" style="width:100%;border-radius:12px;box-shadow:var(--shadow)" />
+      </div>
+    </div>
+
+    <div id="about" class="card" style="margin-top:18px">
+      <h2 style="margin-top:0">About</h2>
+      <p class="muted">Short bio — a couple of lines that tell people who you are, what you're building, and how to contact you.</p>
+      <ul style="margin-top:12px;color:var(--muted);padding-left:18px">
+        <li>Frontend development: HTML, CSS, JavaScript</li>
+        <li>Photography & visual storytelling</li>
+        <li>Open to collaboration and freelance</li>
+      </ul>
+    </div>
+
+    <div id="projects" class="card" style="margin-top:18px">
+      <h2 style="margin-top:0">Selected Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Portfolio site</h3>
+          <p>Static site showcasing UI work and photo galleries.</p>
+        </article>
+        <article class="project">
+          <h3>Poultry Farm Management System</h3>
+          <p>Student project: inventory, attendance, and record-keeping system.</p>
+        </article>
+        <article class="project">
+          <h3>Mini E‑commerce</h3>
+          <p>Simple product card layout with responsive grid and cart UX.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <aside>
+    <div class="info card">
+      <div>
+        <h3 style="margin:0">Contact</h3>
+        <p class="muted" style="margin-top:6px">Say hello — <a href="mailto:you@example.com" style="color:var(--accent);text-decoration:none">senugaoluwakay@gmail.com</a></p>
+      </div>
+
+      <div class="stat muted"><span>Location</span><span>Nigeria</span></div>
+      <div class="stat muted"><span>Availability</span><span>Open to work</span></div>
+
+      <div style="margin-top:6px">
+        <a class="btn" href="#contact">Hire me</a>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h4 style="margin:0">Skills</h4>
+      <p class="muted" style="margin-top:8px">HTML • CSS • JavaScript • React • Photography</p>
+    </div>
+  </aside>
+</main>
+
+<section id="contact" class="card" style="margin-top:18px">
+  <h2 style="margin-top:0">Contact</h2>
+  <p class="muted">Prefer email? Send a note to <a href="mailto:senugaoluwakay@gmail.com" style="color:var(--accent);text-decoration:none">senugaoluwakay@gmail.com</a>.</p>
+</section>
+
+<footer>
+  © <span id="year"></span> Senuga 
+</footer>
+
+</div>
+</body>
+</html>
